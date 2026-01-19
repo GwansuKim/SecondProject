@@ -7,10 +7,10 @@ public class NetworkStudy : ModuleRules
 	public NetworkStudy(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
-	
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "UMG" });
 
-		PublicIncludePaths.AddRange(new string[] { "NetworkStudy" });
+        PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput", "AnimGraphRuntime", "NavigationSystem", "AIModule", "UMG", "HTTP", "Json", "JsonUtilities" });
+
+        PublicIncludePaths.AddRange(new string[] { "NetworkStudy" });
 
 		PrivateDependencyModuleNames.AddRange(new string[] {  });
 
